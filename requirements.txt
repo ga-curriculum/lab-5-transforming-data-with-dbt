@@ -1,0 +1,10 @@
+# Requirements for Lab 05: Building Data Models With dbt
+# Install with: pip install -r requirements.txt
+
+# For notebook-based lab (DuckDB simulation)
+duckdb>=0.9.0
+pandas>=2.0.0
+
+# For full dbt CLI experience (optional)
+dbt-core>=1.6.0
+dbt-duckdb>=1.6.0
